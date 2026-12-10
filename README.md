@@ -48,3 +48,10 @@ An equilateral triangle has three 60-degree angles. A right triangle must have o
 ## AI-use disclosure
 
 This code was generated with assistance from GitHub Copilot and ChatGPT. The tools provided suggestions and code snippets, which were reviewed and modified by the developer for correctness and adherence to the project requirements.
+
+
+## Interactive demo
+
+Try the classifier in your browser: drag the triangle sides, load the boundary presets (3-4-5, degenerate 2-3-5, invalid 2-3-10), and see which test case fires.
+
+Live demo: https://woodma11.github.io/triangle-classifier/demo/
